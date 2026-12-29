@@ -51,6 +51,4 @@ Additional technical training through Ford's Fairlane Training Center and Micros
 
 ## Professional Interests
 
-## Professional Interests
-
 Business Systems Analysis, Systems Architecture, Database Architecture, Data Modeling, Enterprise Solutions, and Business Process Improvement.
